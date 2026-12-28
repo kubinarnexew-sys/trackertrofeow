@@ -1,11 +1,17 @@
 {
- "version": 13,
- "sha256": "2ef0f85929334ca3f8cfe91173a97b99027bb2fafc2595c3af6b948e7c4fd263",
+ "version": 14,
+ "sha256": "07d7af3336885b924207c50f12a9958a9f84003fe6e773b3ee23bd387f2ca487",
  "notes": [
-  "Dodano menu na dole ekranu na telefonie: Główna, Oceny misji, Aktualizacje i Ustawienia",
-  "Dodano przycisk Zaktualizuj w Ustawieniach aplikacji, gdy pojawi się nowa wersja",
-  "Zmieniono przewijanie na telefonie: na górze zostają tylko filtry, a nie pół ekranu",
-  "Zmieniono listę trofeów na telefonie: Porada jest obok punktów, więc na ekranie mieści się więcej trofeów",
-  "Naprawiono ucięty rząd filtrów na telefonie i za mały obszar odhaczania"
+  "Naprawiono szukanie bez polskich znaków: „zloto” znajduje teraz „złoto”",
+  "Naprawiono menu na dole, które przy pisaniu wchodziło nad klawiaturę",
+  "Naprawiono wyniki szukania schowane pod klawiaturą na telefonie",
+  "Naprawiono tytuł gry nachodzący na przycisk mapy przy dużym tekście",
+  "Naprawiono filtry: po przejściu do innej gry zaczynają się znowu od „Wszystkie”",
+  "Naprawiono pasek z zegarem w aplikacji: ma teraz ten sam kolor co góra strony",
+  "Naprawiono sprawdzanie aktualizacji, gdy aplikacja długo działa w tle",
+  "Naprawiono tracker otwarty w dwóch kartach: jedna karta nie kasuje już postępu z drugiej",
+  "Naprawiono wczytywanie zapisu: jeden uszkodzony wpis nie blokuje ocen i ikon",
+  "Dodano ostrzeżenie, gdy w pamięci brakuje miejsca na zapisanie postępu",
+  "Zmieniono mylące opisy resetu postępu, przyklejonego nagłówka i zmiany ikony"
  ]
 }
