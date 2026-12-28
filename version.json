@@ -1,0 +1,11 @@
+{
+ "version": 13,
+ "sha256": "2ef0f85929334ca3f8cfe91173a97b99027bb2fafc2595c3af6b948e7c4fd263",
+ "notes": [
+  "Dodano menu na dole ekranu na telefonie: Główna, Oceny misji, Aktualizacje i Ustawienia",
+  "Dodano przycisk Zaktualizuj w Ustawieniach aplikacji, gdy pojawi się nowa wersja",
+  "Zmieniono przewijanie na telefonie: na górze zostają tylko filtry, a nie pół ekranu",
+  "Zmieniono listę trofeów na telefonie: Porada jest obok punktów, więc na ekranie mieści się więcej trofeów",
+  "Naprawiono ucięty rząd filtrów na telefonie i za mały obszar odhaczania"
+ ]
+}
