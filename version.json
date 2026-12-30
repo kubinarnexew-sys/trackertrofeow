@@ -1,17 +1,12 @@
 {
- "version": 14,
- "sha256": "07d7af3336885b924207c50f12a9958a9f84003fe6e773b3ee23bd387f2ca487",
+ "version": 18,
+ "sha256": "00419a4fcec279a1afdbc2981516eee2e0ef4c30a0bb5edf71381374dcb27ca5",
  "notes": [
-  "Naprawiono szukanie bez polskich znaków: „zloto” znajduje teraz „złoto”",
-  "Naprawiono menu na dole, które przy pisaniu wchodziło nad klawiaturę",
-  "Naprawiono wyniki szukania schowane pod klawiaturą na telefonie",
-  "Naprawiono tytuł gry nachodzący na przycisk mapy przy dużym tekście",
-  "Naprawiono filtry: po przejściu do innej gry zaczynają się znowu od „Wszystkie”",
-  "Naprawiono pasek z zegarem w aplikacji: ma teraz ten sam kolor co góra strony",
-  "Naprawiono sprawdzanie aktualizacji, gdy aplikacja długo działa w tle",
-  "Naprawiono tracker otwarty w dwóch kartach: jedna karta nie kasuje już postępu z drugiej",
-  "Naprawiono wczytywanie zapisu: jeden uszkodzony wpis nie blokuje ocen i ikon",
-  "Dodano ostrzeżenie, gdy w pamięci brakuje miejsca na zapisanie postępu",
-  "Zmieniono mylące opisy resetu postępu, przyklejonego nagłówka i zmiany ikony"
+  "Dodano Elden Ring: 42 trofea z polskimi nazwami, wskazówkami, rzadkością z PSN i planem do platyny",
+  "Dodano Elden Ring Nightreign: 37 trofeów z polskimi nazwami, wskazówkami, rzadkością z PSN i planem do platyny",
+  "Dodano okładki obu gier z Twoich zdjęć",
+  "Dodano oceny bossów w Elden Ring i oceny wypraw w Nightreign",
+  "Dodano ostrzeżenia, co można przegapić, z listą 9 legendarnych broni",
+  "Dodano mapy i poradniki bossów pod przyciskiem u góry obu gier"
  ]
 }
